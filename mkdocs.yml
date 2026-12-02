@@ -1,14 +1,14 @@
 site_name: Pokemon Bellator
-site_url: https://.github.io/pokemon-bellator
+site_url: https://justpauw.github.io/pokemon-bellator/
 site_description: Wiki for the fan-game Pokemon Bellator
-site_author: ''
-repo_url: https://github.com//pokemon-bellator
+site_author: 'justPauw'
+repo_url: https://github.com/justPauw/pokemon-bellator
 theme:
   name: material
   features:
   - content.tabls.links
   - content.tooltips
-  favicon: img/items/poke-ball.png
+  favicon: img/items/premier-ball.png
   palette:
   - media: '(prefers-color-scheme: light)'
     primary: black
@@ -18,7 +18,7 @@ theme:
       name: Switch to dark mode
   - media: '(prefers-color-scheme: dark)'
     primary: black
-    scheme: default
+    scheme: slate
     toggle:
       icon: material/eye
       name: Switch to light mode
